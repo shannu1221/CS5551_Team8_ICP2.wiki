@@ -1,3 +1,6 @@
+### View 
+![Front_View](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Front_End_view.PNG)
+
 ### **Style**
 ![Style](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Style.PNG)
 
