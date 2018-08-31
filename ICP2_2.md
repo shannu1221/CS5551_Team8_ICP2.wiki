@@ -1,3 +1,7 @@
+### **Style**
+![Style](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Style.PNG)
+
+This code is responsible for styling the view of the web page.
 ### **Controller Logic**
 
 ![Controller logic](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Controller_logic.PNG)
