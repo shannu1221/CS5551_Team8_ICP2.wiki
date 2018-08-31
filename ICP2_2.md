@@ -1,6 +1,11 @@
 ### **Controller Logic**
 
 ![Controller logic](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Controller_logic.PNG)
+
+This is responsible for reading the User input, in this case Statename and Cityname and perform a request to remove
+server to fetch the weather information, log the data and store the information for viewer to display
+
+
 ### **$http service**
 Used $http service get to fetch weather data of a city using the following api:
 
