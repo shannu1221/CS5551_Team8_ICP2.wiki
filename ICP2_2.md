@@ -16,7 +16,7 @@ server to fetch the weather information, log the data and store the information 
 
 
 ### **$http service**
-Used $http service get to fetch weather data of a city using the following api:
+Used $http service **get** to fetch weather data of a city using the following api:
 
 http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/statecode/cityname.json 
 
