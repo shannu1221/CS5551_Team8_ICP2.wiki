@@ -1,3 +1,6 @@
+### **Controller Logic**
+
+![Controller logic](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/Controller_logic.PNG)
 ### **$http service**
 Used $http service get to fetch weather data of a city using the following api:
 
@@ -5,6 +8,7 @@ http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/statecode/cityname.jso
 
 where statecode and cityname details are fed through text fields
 
+![Code snippet for http service](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Code/http_service.PNG)
 This code is responsible for fetching the weather data of a particular city and State
 
 
