@@ -1,4 +1,4 @@
-### Snapshots of Results of some tests
+### **Snapshots of some Test Results**
 ![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Results/Output1.PNG)
 
 ![Output2](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_2/Results/Output2.PNG)
