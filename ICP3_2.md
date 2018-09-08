@@ -1,6 +1,5 @@
 # **Objective :** 
-    The objective of this assignment is to create keys from Nutritionix and IBM Watson so that we can use RESTAPIs
-which has credentials of user added to API for server to authorize.
+    The objective of this assignment is to create keys from Nutritionix and IBM Watson so that we can use RESTAPIs which has credentials of user added to API for server to authorize.
 
 # **View**
 ![](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_3/Code/Receipe_Code.PNG)
