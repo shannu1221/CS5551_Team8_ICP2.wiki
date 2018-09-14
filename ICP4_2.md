@@ -10,7 +10,7 @@ and logout from application when desired.
 
 **Back End**: JAVA
 
-**API used**: translate.yandex.net/api/v1.5
+**API URL**: "https://api.fullcontact.com/v2/person.json?"
 
 Description:
    The APP consists of 2 Activities, i.e 1)LoginActivity and 2)TranslateActivity
