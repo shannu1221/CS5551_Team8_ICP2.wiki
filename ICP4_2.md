@@ -55,3 +55,20 @@ Activity Translate
 ![Content Translate3](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Content_translate3.PNG)
 
 These files have design logic for the TranslateActivity like text fields for search text, Spinner for the language to be chosen,Buttons for Convert and Logout. Relative and Linear Layout is used for this.
+
+**Java Files**
+LoginActivity![Login Activity](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/LoginActivity.PNG)
+This code is responsible for reading the user inputs of Username and Password.Upon pressing the login button it validates the user input by cross validating it with the information stored.If the credentials are right then user will prompted (Intent redirect happens) to TranslateActivity or else Error text is displayed. 
+
+TranslateActivity
+![Translate Java](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Translate_Java.PNG)
+![Translate_JAVA1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Translate_Java1.PNG)
+This code is responsible for reading and storing the user input of text to search and the language that user needs to be
+translated to.It then makes and call to API with these inputs.Here we have a try-catch mechanism where in try has logic where client is making a request, if the request fails we will see an error message.If the request is successful, the JSON result, the response given by server is stored,if action of reading JSON data fails, we have a catch mechanism which gives an error message.It also has logic for redirecting to LoginActivity, once the user presses logout button
+
+## **Outputs**
+![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
+![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
+![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
+![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
+
