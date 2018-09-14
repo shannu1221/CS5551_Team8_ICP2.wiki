@@ -18,7 +18,7 @@ Description:
 User enters his/her credentials here using the text fields and logins into the application upon pressing the login button
 
 2)TranslateActivity:
-https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output5.png
+![TranslateActivity](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output5.png)
 
 User enters the text that they want to translate in the text field, choose the language they desire from the scroll bar,
 and then upon pressing the button Convert they will see the text translated into the language they have chosen.Then after pressing logout they will logout from the application.
