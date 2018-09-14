@@ -1,6 +1,6 @@
 # **Translate App**
 
-## **Objective : ** 
+## Objective :  
    To create an application where an user can login with his credentials and choose the language and the text he/she wants
 and logout from application when desired.
 
