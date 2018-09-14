@@ -68,7 +68,22 @@ translated to.It then makes and call to API with these inputs.Here we have a try
 
 ## **Outputs**
 ![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
-![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
-![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
-![Output1](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output1.png)
+![Output2](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output2.png)
+![Output3](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output3.png)
+![Output4](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output4.png)
+![Output5](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output5.png)
+![Output6](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_4/Documentation/Output6.png)
 
+**Differentiate –Linear, Framed, Relative & Constrained layouts:**
+1)Linear Layout aligns the widgets or elements in a linear fashion. It has 2 orientations, Vertical and Horizontal
+2)In Relative Layout widgets (such as Text Views, Buttons, etc.) are represented with respect to previous widget or parent View.
+3)The Frame Layout is a placeholder on screen that you can use to display a single view.
+4)Constraint Layout is a ViewGroup which allows you to position and size widgets in a flexible way
+
+**Differentiate –implicit and explicit intent**
+Explicit intent names the component whereas Implicit Intents have not specified a component.
+E.g: The java class which should be called Implicit intent asked the system to perform a service without telling the system which java class should do this service.
+
+**Do the android apps have main() –Justify your answer in either case**
+In a core Java program JVM will search for the main() method in the class and start executing.
+But in Android, the Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and that is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method.
