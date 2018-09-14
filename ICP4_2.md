@@ -5,8 +5,11 @@
 and logout from application when desired.
 
 **Platform**: Android
+
 **Front End**: XML
+
 **Back End**: JAVA
+
 **API used**: translate.yandex.net/api/v1.5
 
 Description:
