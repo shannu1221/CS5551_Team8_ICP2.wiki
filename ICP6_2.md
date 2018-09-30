@@ -36,4 +36,4 @@ The code above has front end logic for Register Page. It has title, Text fields 
 
 ![Register_Css](https://github.com/shannu1221/CS5551_Team8_ICP2/blob/master/ICP2_6/Documentation/Register_CSS.PNG)
 
-The code above has logic for Styling Register page
+The code above has logic for Styling Register page.
